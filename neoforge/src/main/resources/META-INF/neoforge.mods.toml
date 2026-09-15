@@ -7,27 +7,28 @@ modId = "potioncounter"
 displayName = "PotionCounter"
 version = "${version}"
 
-logoFile = "assets/potioncounter/icon.png"
+iconFile = "assets/potioncounter/icon.png"
 authors = "uku"
 description = "shows how many potions you have left in your inventory"
+displayURL = "https://modrinth.com/project/JzdjByS4"
 
 [[dependencies.potioncounter]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.2,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "CLIENT"
 
 [[dependencies.potioncounter]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.2.0.0-beta,)"
+versionRange = "[26.3.0.0-beta,)"
 ordering = "NONE"
 side = "CLIENT"
 
 [[dependencies.potioncounter]]
 modId = "ukulib"
 type = "required"
-versionRange = "[2.1.0,3)"
+versionRange = "[2.2.0,3)"
 ordering = "NONE"
 side = "CLIENT"
